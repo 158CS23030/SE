@@ -1,0 +1,46 @@
+import pandas as pd
+import seaborn as sns 
+import matplotlib.pyplot as plt
+
+#load the Iris dataset
+df=pd.read_csv("iris.csv")
+
+#Display the first few rows
+print(df.head())
+
+sns.scatterplot(data=df, x='sepal_length', y='sepal_width', hue='species')
+
+#show the plot 
+plt.show()
+
+
+
+
+
+
+
+
+a=np.array([1,2,3,4,5])
+print("Array a:",a)
+sum=np.sum(a)
+print ("sum :",sum)
+product=np.prod(a)
+print("Product:",product)
+mean=np.mean(a)
+print("Mean:",mean)
+Standard_deviation=np.std(a)
+print("Standard deviation:",Standard_deviation)
+variance=np.var(a)
+print("Variance:",variance)
+Minimum=np.min(a)
+print("Minimum value:",Minimum)
+Maximum=np.max(a)
+print("Maximum value:",Maximum)
+Minimum_index=np.argmin(a)
+print("Minimum index:",Minimum_index)
+Maximum_index=np.argmax(a)
+print("Maximum index:",Maximum_index)
+Median=np.median(a)
+print("Median:",Median)
+prod=np.prod(a)
+print("Product:",prod)
